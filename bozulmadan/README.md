@@ -77,7 +77,7 @@ Kullanıcının girdiği yaş, yük, yer ve bakım tarihi, modelin beklediği s�
 - **Veri seti:** AI4I 2020 Predictive Maintenance Dataset, [UCI Machine Learning Repository](https://doi.org/10.24432/C5HS5C), CC BY 4.0. S. Matzka, "Explainable Artificial Intelligence for Predictive Maintenance Applications", AI4I 2020.
 - **Hava durumu:** [Open-Meteo](https://open-meteo.com/) ve [MET Norway](https://api.met.no/)
 - **Bakım aralıkları:** Kaynak bağlantıları `bilgi.py` içindedir. Kaynağı olmayanlar genel öneridir.
-- **Yapay zekâ kodlama aracı:** Günlük kullanım sürümünün kodu ve içeriği Claude (Anthropic) ile hazırlandı.
+- **Yapay zekâ kodlama aracı:** Günlük kullanım sürümü ve arayüz için Claude'dan yardım alındı.
 
 ## Ekip
 
